@@ -1,0 +1,120 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    margin: 0;
+}
+
+/* HEADER */
+.hero-section {
+    min-height: 75vh;
+    background: linear-gradient(135deg, #0d6efd, #212529);
+    padding: 80px 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero-section h1 {
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.4);
+}
+
+/* CONSISTENT GRID HEIGHTS */
+main {
+    min-height: auto;
+}
+
+section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* CARDS */
+.hover-card,
+.skill-card,
+.project-card {
+    transition: all 0.3s ease;
+}
+
+.hover-card:hover,
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2) !important;
+}
+
+/* PROJECT IMAGES */
+.project-img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* FOOTER */
+.footer-section {
+    min-height: 180px;
+    background: linear-gradient(135deg, #212529, #0d6efd);
+}
+
+/* POSITIONED CONTACT BOX */
+.contact-box {
+    right: 20px;
+    bottom: 10px;
+}
+
+/* NAVBAR HOVER */
+.nav-link {
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #0dcaf0 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 60vh;
+        padding: 60px 15px;
+    }
+
+    .contact-box {
+        position: static !important;
+        text-align: center !important;
+        padding-bottom: 20px;
+    }
+
+    .project-img {
+        height: 220px;
+    }
+}
+
+/* FIXED GRID ROW HEIGHTS */
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+/* EXPLICIT HEADER/FOOTER HEIGHTS */
+.hero-section {
+    min-height: 75vh;
+}
+
+.footer-section {
+    min-height: 180px;
+    position: relative;
+}
+
+/* POSITIONED CONTACT BOX WITH VISIBLE TEXT */
+.contact-box {
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    background-color: rgba(255,255,255,0.92);
+    color: black;
+    border-radius: 10px;
+    padding: 12px 16px;
+}
